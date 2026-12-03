@@ -21,7 +21,7 @@
                 "open_issues": 40,
                 "owner": "rail-berkeley",
                 "repo": "rlkit",
-                "stars": 2956,
+                "stars": 2957,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:01:50.331Z"
@@ -503,7 +503,7 @@
                 "open_issues": 359,
                 "owner": "google-deepmind",
                 "repo": "deepmind-research",
-                "stars": 15326,
+                "stars": 15330,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:01:50.331Z"
@@ -545,7 +545,7 @@
                 "open_issues": 70,
                 "owner": "takuseno",
                 "repo": "d3rlpy",
-                "stars": 1686,
+                "stars": 1687,
                 "topics": [
                   "deep-learning",
                   "deep-reinforcement-learning",
@@ -1138,7 +1138,7 @@
             "open_issues": 359,
             "owner": "google-deepmind",
             "repo": "deepmind-research",
-            "stars": 15326,
+            "stars": 15330,
             "topics": []
           },
           "first_seen": "2026-08-28T19:01:50.331Z"
@@ -1159,7 +1159,7 @@
             "open_issues": 30,
             "owner": "Farama-Foundation",
             "repo": "Minari",
-            "stars": 1723,
+            "stars": 1724,
             "topics": [
               "datasets",
               "gymnasium",
@@ -1206,7 +1206,7 @@
             "open_issues": 70,
             "owner": "takuseno",
             "repo": "d3rlpy",
-            "stars": 1686,
+            "stars": 1687,
             "topics": [
               "deep-learning",
               "deep-reinforcement-learning",
@@ -1655,7 +1655,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:37:51.050Z",
+    "last_updated": "2026-12-03T08:18:27.435Z",
     "original_repository_info": {
       "archived": false,
       "description": "An index of algorithms for offline reinforcement learning (offline-rl)",
